@@ -1,0 +1,11 @@
+SYLLOGIMOUS WEB 2.0.1 - NETLIFY
+
+GitHub-connected Netlify deployment:
+1. Extract this ZIP.
+2. Upload every extracted item to the repository root.
+3. Confirm index.html is visible at the repository root.
+4. In Netlify, leave the build command empty and publish the repository root (.).
+5. Choose Clear cache and deploy site.
+
+Do not upload only the ZIP as a repository file. Do not use the GitHub Pages
+package on Netlify; its repository-specific base path will cause a blank page.
